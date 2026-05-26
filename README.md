@@ -1,0 +1,3 @@
+- Add all files to a path
+- Simulation is initiated by running the RDE_ROM.m file
+- calibrate_q.m is soley used to show how the value of phenomenological heat release, q, is evaluated.
